@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --surface: rgba(255, 255, 255, 0.7);
+  --surface-lighter: rgba(255, 255, 255, 0.9);
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --accent: #8b5cf6;
+  --text-base: #0f172a;
+  --text-muted: #64748b;
+}
+
+.dark {
+  --background: #020617;
+  --surface: rgba(30, 41, 59, 0.7);
+  --surface-lighter: rgba(51, 65, 85, 0.8);
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --accent: #8b5cf6;
+  --text-base: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-textBase antialiased overflow-x-hidden;
+    font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface backdrop-blur-md border border-white/10 shadow-lg;
+  }
+  .glass-panel-light {
+    @apply bg-surfaceLighter backdrop-blur-md border border-white/10 shadow-xl;
+  }
+}

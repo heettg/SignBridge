@@ -1,0 +1,35 @@
+{
+  "alphabet": [
+    "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+    "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"
+  ],
+  "numbers": [
+    "0", "1", "2", "3", "4", "5", "6", "7", "8", "9"
+  ],
+  "words": [
+    "HELLO", "THANK YOU", "YES", "NO", "PLEASE", "SORRY",
+    "HELP", "GOOD", "BAD", "STOP", "WELCOME", "GOOD MORNING", "GOOD NIGHT",
+    "I LOVE YOU", "MY NAME IS", "HOW ARE YOU", "FINE",
+
+    "WATER", "FOOD", "EAT", "DRINK", "SLEEP", "WAKE UP",
+    "GO", "COME", "SIT", "STAND", "WALK", "RUN",
+
+    "I", "YOU", "WE", "HE", "SHE", "THEY", "ME", "US",
+
+    "HOME", "SCHOOL", "WORK", "HOSPITAL", "BATHROOM", "OUTSIDE",
+
+    "LOVE", "HAPPY", "SAD", "ANGRY", "SCARED", "TIRED", "SICK",
+    "PAIN", "HURT", "FEVER",
+
+    "MORE", "LESS", "HOT", "COLD", "BIG", "SMALL", "FAST", "SLOW",
+    "LEFT", "RIGHT", "UP", "DOWN", "HERE", "THERE",
+
+    "WHAT", "WHERE", "WHEN", "WHO", "WHY", "HOW",
+    "TODAY", "TOMORROW", "YESTERDAY", "NOW", "LATER", "AGAIN",
+
+    "DANGER", "EMERGENCY", "CALL", "POLICE", "FIRE",
+
+    "GOOD MORNING", "GOOD AFTERNOON", "GOOD EVENING",
+    "SEE YOU", "BYE", "WAIT", "READY", "UNDERSTAND", "REPEAT"
+  ]
+}
