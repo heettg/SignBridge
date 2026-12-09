@@ -170,24 +170,6 @@ npm run dev
 
 ---
 
-## 🎓 Viva / Presentation Guide
-
-### Key Exam Questions & Answers
-
-**Q1: Why is WebRTC used for video and Socket.IO for signaling?**
-> *Answer*: WebRTC delivers low-latency peer-to-peer media streaming directly between user browsers, avoiding server bandwidth bottlenecks. Socket.IO is used only for room discovery, WebRTC session negotiation (`offer`, `answer`, `ICE candidates`), live caption broadcasting, and chat.
-
-**Q2: How are hand landmarks normalized?**
-> *Answer*: MediaPipe outputs raw pixel coordinates which vary depending on user position. We normalize by subtracting the wrist coordinates `(x0, y0, z0)` from all 21 points and dividing by the maximum palm radius. This makes the landmark vector invariant to scale and translation.
-
-**Q3: How do you prevent duplicate captions from flooding the screen?**
-> *Answer*: We implemented a `PredictionStabilizer` that requires 5 consecutive video frames to agree on the same gesture with >= 80% confidence, followed by an 800ms cooldown period before emitting a new caption event.
-
-**Q4: Is any user video or biometric landmark data stored on a database?**
-> *Answer*: No. Video and audio remain strictly peer-to-peer over WebRTC. Hand landmark processing occurs entirely client-side in the browser. Rooms, call sessions, and transcripts are stored temporarily in-memory and cleared when call ends.
-
----
-
 ## 📌 Future Improvements
 - Multi-hand temporal sequence classification using LSTM/Transformer models.
 - Support for Indian Sign Language (ISL) and International Sign (IS) gesture sets.
